@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TurboList Version="1.0.8.0">
+	<Task>
+		<Description>Para las tareas para hacer algún día</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+	<Task>
+		<Description>Toque y presionado para opciones</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+</TurboList>

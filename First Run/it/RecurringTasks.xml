@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TurboList Version="1.0.8.0">
+	<Task>
+		<Description>Per compiti so ripete</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+	<Task>
+		<Description>Toccare e tenere premuto per le opzioni</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+</TurboList>

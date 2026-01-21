@@ -1,0 +1,69 @@
+Customize tile, so that all WideContent is same font size: http://www.jphellemons.nl/post/Live-tiles-in-Windows-Phone-8.aspx
+Load data asynchronously
+Add animations for item inserts/removals - http://blogs.msdn.com/b/jasongin/archive/2011/01/03/wp7-reorderlistbox-improvements-rearrange-animations-and-more.aspx
+Add speech-to-text (add a new note by voice)
+
+Done
+Make 3 ItemViewModels
+Pivot app(?) (or Pano..?)
+3 Panes
+	Active
+	Recurring
+	Eventually
+	Completed
+Make appbar
+	ToDo: New, Clear Complete
+	Recurring: New
+	Eventual: New
+	Completed: Clear
+Make Edit page
+Implement Add appbar button (ToDo)
+Implement Add appbar button (Recurring)
+Implement Add appbar button (Eventually)
+Implement Save button on Edit page
+Make hold menu items
+	ToDo: Delete, Copy to recurring, Move to Eventual
+	Recurring: Copy to ToDo
+	Eventual: Move to ToDoImplement Delete item (ToDo)
+Implement Delete item (Recurring)
+Implement Delete item (Eventually)
+Save items to disk
+Read items from disk
+Add word suggestions to Edit page
+Add PropertyChanged eventing so that Edited items get changed on RLB
+Retain checkmarks when reordering items
+Implement Clear Completed button
+Implement Clear Done on Completed pane
+Implement IsDirty functionality everywhere
+Change Edit functionality - make a tap bring it up
+Add Restore menu item on Completed pane
+Reduce font size
+Adjust positioning of checkboxes
+Adjust spacing between items on ToDo pane (should match spacing on other panes)
+Make "TurboList" size and weight consistent throughout app
+Ensure vertical scrollviewers don't snap back, and that they can show all the data
+Make EditItem apptitle style match PivotItem
+Make number of ToDo items appear on Live Tile
+Make a Tile Image (use a jackrabbit)
+Make top 3 todo items appear on wide live tile
+	Should say "no to do items" if there are none
+Fix bug where entering many lines of notes doesn't seem to save the lines below the first page
+Make vertical scrolling of Notes box usable try http://stackoverflow.com/questions/19754526/windows-phone-8-scrolling-when-keyboard-visible
+Add advertising http://msdn.microsoft.com/en-us/library/advertising-mobile-windows-phone-sdk-intro(v=msads.20).aspx
+Add sample tasks/first run
+Ensure live tile is populated with the sample tasks at first run
+Add CopyToRecurring as an option for tasks on the ToDo list
+Identify language to support
+	Italy, France
+Add About page
+Support landscape mode
+Verify UI layout on all possible device sizes on the Design menu
+Fix bug where double-digits get cut off on the tile
+Add language support for Italy and France
+	Italy
+		Done
+	France
+		Done
+	Spanish
+		Done
+Release v1

@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+*.suo
+/Bin/Debug
+/obj/Debug
+/Bin/Release
+/obj/Release

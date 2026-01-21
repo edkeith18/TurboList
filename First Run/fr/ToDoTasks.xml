@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TurboList Version="1.0.8.0">
+	<Task>
+		<Description>Choses à faire aujourdhui</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>	<Task>
+		<Description>Utiliser les fleches pour -></Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+	<Task>
+		<Description>Touche + pour ajouter</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+	<Task>
+		<Description>Touche ici pour</Description>
+		<Notes></Notes>
+		<IsChecked>1</IsChecked>
+	</Task>
+	<Task>
+		<Description>Touche ici pour modifier</Description>
+		<Notes>Ajouter les notes a propos de la chose a faire
+Noubliez pas la frappe sauve!</Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+	<Task>
+		<Description>Touche et attendre pour les choix</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+</TurboList>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TurboList Version="1.0.8.0">
+	<Task>
+		<Description>Compiti da fare oggi</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>	<Task>
+		<Description>Usare le recce per ordinare -></Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+	<Task>
+		<Description>Toccare il segno più per aggiungere</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+	<Task>
+		<Description>Toccare chiaro a spostarsi Completato</Description>
+		<Notes></Notes>
+		<IsChecked>1</IsChecked>
+	</Task>
+	<Task>
+		<Description>Toccare qui per modificare</Description>
+		<Notes>Aggiungere note su questo compito
+Non dimenticare di colpire Salva
+    </Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+	<Task>
+		<Description>Toccare e tenere premuto per le opzioni</Description>
+		<Notes></Notes>
+		<IsChecked>0</IsChecked>
+	</Task>
+</TurboList>
